@@ -1,0 +1,126 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Ethereal Pearl Necklace",
+      "background_image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBxBRJJ3i9WTNR8WZH0eBwDlEKPw2rPKVYoBLoohsa-NL2SmrQp6QkxjWLk92OAxW2Tye2T56Jg7rbHItF3BjsxlzacH9mrzdQiM8cH3k73wcvXiIc5VpT3SpXezfLViCYFdd1cx5gyQ73HVAQOt_xVLFt5gSzzb6iKQZ2Y4e2G45nQCl37k68gXNj1QM4a5uxWSjNJ5IqONfhqFz9Q8Lw7tkkVCBbSNGuOIcBoDohXsgBfIH55BRCGKhkKDp7uBX19yUALXMIyHi_c",
+      "rating": 4.9,
+      "ratings_count": 120,
+      "price": 420.00,
+      "released": "2023-11-20",
+      "category": { "id": 1, "name": "Necklaces", "slug": "necklaces" },
+      "short_screenshots": [
+        { "id": -1, "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1974&auto=format&fit=crop" },
+        { "id": 1, "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBxBRJJ3i9WTNR8WZH0eBwDlEKPw2rPKVYoBLoohsa-NL2SmrQp6QkxjWLk92OAxW2Tye2T56Jg7rbHItF3BjsxlzacH9mrzdQiM8cH3k73wcvXiIc5VpT3SpXezfLViCYFdd1cx5gyQ73HVAQOt_xVLFt5gSzzb6iKQZ2Y4e2G45nQCl37k68gXNj1QM4a5uxWSjNJ5IqONfhqFz9Q8Lw7tkkVCBbSNGuOIcBoDohXsgBfIH55BRCGKhkKDp7uBX19yUALXMIyHi_c" },
+        { "id": 2, "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1974&auto=format&fit=crop" }
+      ],
+      "description": "<p>18k Gold & Freshwater Pearl. An exquisite piece meant to drape elegantly, bringing a soft luminescent glow to any ensemble.</p>"
+    },
+    {
+      "id": 2,
+      "name": "Aura Gold Hoops",
+      "background_image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBd7_o9yhu03lG5yBl4QHEMpvyY6ErqXjQKe41jiR_IKQWOjsbnnbCITE-L6DnqN6hiMYLcxoX79RtJUFxd81GP7hk-wvMM-2OacdWr3eJJaWjHCrTnxkyKShw_44QAJE5KT74u6ihnrRA32HVWP5cgRUlcv9BMFY1nlzq15whJwu1KgCsx5dujLi89tqWCJjrpeHYDUPg1zA29bfEeiyeXQi9DIALOBXbhEjNltI1ENO9I824wLeJWNJARB0YLHZG3ahjGnIDl7JDe",
+      "rating": 4.8,
+      "ratings_count": 185,
+      "price": 850.00,
+      "released": "2024-01-10",
+      "category": { "id": 2, "name": "Earrings", "slug": "earrings" },
+      "short_screenshots": [
+        { "id": -1, "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDGXqc4L_NC3MX5e2DKmgLV0ESoDvhhTGfVJKzARxL2BrLcO7Lgf8awb_COfLMrsXhf3KoyqKxrY2mFf5y5Ucm_DcaD7uCgwmen1IL91IQulYUmV6mKpjkBDT727GQAGcr0-LooRGVThtV-xCBn4u_NJS_4TR3QqONK9sUVuVzGnwBHsarqsUwk5UTEeWrSDjz7OSv1KMFCpmptkmNwqbx-YsNEUyDF9BXTrOtNF0QZjJs65i5lxq9xrU3dAqu9Kar9FjATIuZP2mEK" },
+        { "id": 1, "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAd-cjYt-8z2Hjs3dQnGu2smqQhu5T6LlVR67OcgeEEpilr7hHRNU0UpqCT32gfBaTuA9txDJaQQ8wwRB_WgN0hR-U3hODvDOfvfeDs3ae8-Sm4TpUfYYMroAgKzD9AGSpC2OKPya-sZSgXvipU6z0jSlk22NqJzcqe8Q2u9QeEQYiWJZzg4_DvSwE00Xx3aB4X0Nsi5uWQwcQzHg1Jpu6RH3NH_wnpjp6CBBmp9M5NiMFKVKWv31rWsZjypWvB4iTCjxzimjz4qBGx" }
+      ],
+      "description": "<p>Pave Diamonds & 18k Yellow Gold. Intricate diamond detailing that captures and reflects light brilliantly.</p>"
+    },
+    {
+      "id": 3,
+      "name": "Nova Ring Stack",
+      "background_image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAY-zKL5RSmmYV9KQxticSaYOEYxm3bi2nLO2jD4HTx4SQ52HVp94OuPijUDfZ08ERVjRE_nXP4J0NIPFRFWHb1U0EMyPNWWRfRbX5qA51UxT8yTmmX2ya_9hUf4JjiJ0BCQlsz-qxAyjQdHKbXbVn3bQYqpHuEPH5yudylZfyuP_n-hJieqHC4GLFCHpswGfAPB53fN2GozfuMEPHIg5O5rq5k6vIEsbRmIooI6ca39beOPTLMKSvgRUb_W_VNWXrEjv6stMSG6ydV",
+      "rating": 4.6,
+      "ratings_count": 92,
+      "price": 310.00,
+      "released": "2023-08-15",
+      "category": { "id": 3, "name": "Rings", "slug": "rings" },
+      "short_screenshots": [
+        { "id": -1, "image": "https://images.unsplash.com/photo-1605100804763-247f67b3f876?q=80&w=2070&auto=format&fit=crop" },
+        { "id": 3, "image": "https://images.unsplash.com/photo-1608041300096-7ea5779093ae?q=80&w=1974&auto=format&fit=crop" }
+      ],
+      "description": "<p>Set of 3 Rose Gold Bands. Minimalist and elegant, allowing you to layer them freely for an understated yet luxurious look.</p>"
+    },
+    {
+      "id": 4,
+      "name": "Lunar Cuff",
+      "background_image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBkNPMyHejWVTLrssh5aOZUeen931EvRQK_ADg9RAqvdtUIBw_LZ4WmkjR-rgmTnvO4YVE3JF9Z6PZd10gfaQ4Bg0lHElRTUUudD-EwQrdDRBDTDaqmB1Z8vc2Iq756pXGKQCc68kkg9V8GB4PARfihsU7CJ6rb3YwMOUFv1JwEfMQqrB3F_xc_LagpNbMT6_pbdKWzT4A4ur5s1c8nS8380ECv3V-IQyjI-3S6FD_EuemZz1jzGc80AIQBz9InwCAXhc3roSVmIaGc",
+      "rating": 4.7,
+      "ratings_count": 64,
+      "price": 580.00,
+      "released": "2023-10-05",
+      "category": { "id": 4, "name": "Bracelets", "slug": "bracelets" },
+      "short_screenshots": [
+        { "id": -1, "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=2070&auto=format&fit=crop" }
+      ],
+      "description": "<p>Brushed Sterling Silver. A dramatic, sculptural silver bracelet that makes a resolute styling statement.</p>"
+    },
+    {
+      "id": 5,
+      "name": "Solitaire Droplet",
+      "background_image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAYlHhRrVH4R1aHWLOUYJLbWgfBZxzeKTdsTOLNqS5s5KlBeCSOdUfT_KBbxYrQs1o7jPb2GA4yjE3ViXB6w0ZQv3-emAAXcEFiM2LmlJS7seiqhpvT1fyU14EHWiqrZ5El1VsxwxKzs2YQFrt2-UuYpUuZ41f6kcBsTvw6XJRWg9gE_pVZl9YSAy6o1aw89X_LhbaWsnCtyjWbFCDFUmgeHyM21u7iZiCtR-lNf0QZEMnjZaFxqY8yJcOf3abYyN5Sm-arhpvj2i-F",
+      "rating": 5.0,
+      "ratings_count": 41,
+      "price": 1200.00,
+      "released": "2024-02-14",
+      "category": { "id": 1, "name": "Necklaces", "slug": "necklaces" },
+      "short_screenshots": [
+        { "id": -1, "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1974&auto=format&fit=crop" }
+      ],
+      "description": "<p>Lab-Grown Diamond & Platinum. A stunning pendant necklace that sits gracefully on the collarbone.</p>"
+    },
+    {
+      "id": 6,
+      "name": "Mariposa Studs",
+      "background_image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBp8i65-HzTtchzx3Dntw8XdifUBKXgGZTu2B-E13C_m3e5fEFC5-vIQP2xrLzTSVzVlKptIwy_DqiDOJn60E9PGkoqSy2Z82dUePD56k7Z81hMCJyAH3EIu87zZrzygMLFeAhadLHrU6A0JzJBi6EQ9kcQv41rQlm_tV910CRyOXRTF03BgEgpi6vmY3j0GRpq9TwEaquTeeJ7fohP7Eu0lYXiR-LcoWkIVCKuPGMHj3T6tmARWRZhaogRtOqxsj0EBwwAGX_GcqOu",
+      "rating": 4.5,
+      "ratings_count": 210,
+      "price": 195.00,
+      "released": "2023-05-22",
+      "category": { "id": 2, "name": "Earrings", "slug": "earrings" },
+      "short_screenshots": [
+        { "id": -1, "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDGXqc4L_NC3MX5e2DKmgLV0ESoDvhhTGfVJKzARxL2BrLcO7Lgf8awb_COfLMrsXhf3KoyqKxrY2mFf5y5Ucm_DcaD7uCgwmen1IL91IQulYUmV6mKpjkBDT727GQAGcr0-LooRGVThtV-xCBn4u_NJS_4TR3QqONK9sUVuVzGnwBHsarqsUwk5UTEeWrSDjz7OSv1KMFCpmptkmNwqbx-YsNEUyDF9BXTrOtNF0QZjJs65i5lxq9xrU3dAqu9Kar9FjATIuZP2mEK" }
+      ],
+      "description": "<p>24k Gold Vermeil. Delicate butterfly design that adds a gentle, feminine touch to your everyday aesthetic.</p>"
+    },
+    {
+      "id": 7,
+      "name": "Emerald Cascade Earrings",
+      "background_image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1974&auto=format&fit=crop",
+      "rating": 4.9,
+      "ratings_count": 55,
+      "price": 245.00,
+      "released": "2024-03-01",
+      "category": { "id": 2, "name": "Earrings", "slug": "earrings" },
+      "short_screenshots": [
+        { "id": -1, "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1974&auto=format&fit=crop" }
+      ],
+      "description": "<p>Emerald and Gold. A luxurious emerald cascade designed to turn heads.</p>"
+    },
+    {
+      "id": 8,
+      "name": "Starlight Eternity Ring",
+      "background_image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?q=80&w=2075&auto=format&fit=crop",
+      "rating": 4.8,
+      "ratings_count": 140,
+      "price": 420.00,
+      "released": "2023-12-11",
+      "category": { "id": 3, "name": "Rings", "slug": "rings" },
+      "short_screenshots": [
+        { "id": -1, "image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?q=80&w=2075&auto=format&fit=crop" }
+      ],
+      "description": "<p>Diamond Eternity Ring. A continuous band of brilliance symbolizing timeless elegance.</p>"
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "Necklaces", "slug": "necklaces" },
+    { "id": 2, "name": "Earrings", "slug": "earrings" },
+    { "id": 3, "name": "Rings", "slug": "rings" },
+    { "id": 4, "name": "Bracelets", "slug": "bracelets" }
+  ]
+}
